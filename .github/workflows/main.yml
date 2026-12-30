@@ -1,0 +1,27 @@
+Build a complete native Android application named "HireBook – මගේ Hire පොත".
+
+Use the uploaded screenshot as a reference for the app concept.
+
+The app is designed for three-wheeler drivers in Sri Lanka to digitally manage their daily hire income and expenses.
+
+Requirements:
+
+1. Entire application must be in Sinhala.
+2. Use Sri Lankan Rupees (LKR).
+3. Create a modern, simple and attractive Android mobile interface.
+4. Dashboard showing today's income, expenses, remaining balance and monthly summary.
+5. Add, edit and delete daily hire records.
+6. Record hire date, amount, customer name and trip details.
+7. Record expenses such as fuel, repairs and other costs.
+8. Automatically calculate daily and monthly income, expenses and profit.
+9. Show hire history and monthly financial reports.
+10. Save data locally on the phone using SQLite or Room database.
+11. Work completely offline without requiring an account.
+12. Add backup and restore features.
+13. Make all buttons, screens, forms and calculations fully functional.
+14. Use Kotlin and Jetpack Compose.
+15. Do not use paid APIs or paid services.
+16. Generate a complete working Android project, not just a visual prototype.
+17. Provide instructions to build and export an installable APK.
+
+Make the app easy for Sri Lankan three-wheeler drivers to use.
